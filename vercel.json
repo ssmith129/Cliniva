@@ -3,7 +3,7 @@
   "framework": null,
   "installCommand": "npm install --legacy-peer-deps",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist/cliniva/browser",
+  "outputDirectory": "dist/salvera/browser",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],

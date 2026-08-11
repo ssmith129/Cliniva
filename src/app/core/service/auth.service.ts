@@ -79,7 +79,7 @@ export class AuthService {
     // Provision the default administrator session (mock credentials). This runs
     // synchronously for the in-memory login service, so the session is in place
     // before route guards evaluate.
-    this.login('clinivaAdmin', 'admin@123').subscribe();
+    this.login('salveraAdmin', 'admin@123').subscribe();
   }
 
   logout() {
