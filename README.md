@@ -4,7 +4,7 @@ Angular 21 hospital / clinic management admin dashboard — a role-based (Admin,
 
 ## Overview
 
-Cliniva is a front-end admin dashboard template for hospital and clinic
+Salvera is a front-end admin dashboard template for hospital and clinic
 management. It ships a large set of feature modules (patients, doctors,
 appointments/calendar, tasks, email, contacts, invoices, and more) behind
 role-guarded, lazy-loaded routes.
@@ -62,8 +62,8 @@ See [`package.json`](package.json) for the complete dependency list.
 
 ```bash
 # Clone the repository
-git clone https://github.com/ssmith129/cliniva.git
-cd cliniva
+git clone https://github.com/ssmith129/salvera.git
+cd salvera
 
 # Install dependencies (.npmrc sets legacy-peer-deps=true)
 npm install
@@ -96,7 +96,7 @@ export const environment = {
 ### 2. AI assistant configuration (runtime)
 
 The AI assistant (`AiService`) is configured at runtime through the UI and
-persisted in `localStorage` under the key `cliniva_ai_config`. Supported
+persisted in `localStorage` under the key `salvera_ai_config`. Supported
 providers are `openai`, `gemini`, `claude`, and `none` (disabled). No API
 keys are stored in the repository.
 
@@ -119,14 +119,14 @@ The default route redirects to `/authentication/signin`. Routing uses
 npm run build
 ```
 
-Artifacts are emitted to `dist/cliniva/` (the browser bundle is under
-`dist/cliniva/browser/`). The production configuration enables output
+Artifacts are emitted to `dist/salvera/` (the browser bundle is under
+`dist/salvera/browser/`). The production configuration enables output
 hashing and the service worker, and enforces bundle budgets (4 MB initial
 warning / 6 MB error).
 
 ### Serve the production build locally
 
-Serve `dist/cliniva/browser/` with any static file server, rewriting all
+Serve `dist/salvera/browser/` with any static file server, rewriting all
 routes to `index.html` (single-page app fallback).
 
 ## Available scripts
@@ -136,7 +136,7 @@ Defined in [`package.json`](package.json):
 | Script | Command | Description |
 | --- | --- | --- |
 | `npm start` | `ng serve` | Run the development server on `http://localhost:4200/`. |
-| `npm run build` | `ng build` | Production build to `dist/cliniva/`. |
+| `npm run build` | `ng build` | Production build to `dist/salvera/`. |
 | `npm test` | `ng test` | Run unit tests via Karma + Jasmine. |
 | `npm run lint` | `ng lint` | Lint `src/**/*.ts` and `src/**/*.html` with angular-eslint. |
 | `npm run ng` | `ng` | Direct access to the Angular CLI. |
@@ -212,7 +212,7 @@ The repository is configured for **Vercel** ([`vercel.json`](vercel.json)):
 
 - **Install command:** `npm install --legacy-peer-deps`
 - **Build command:** `npm run build`
-- **Output directory:** `dist/cliniva/browser`
+- **Output directory:** `dist/salvera/browser`
 - **Rewrites:** all routes fall back to `/index.html` (SPA routing)
 - **Caching headers:** immutable long-cache for hashed static assets; `no-cache` for `ngsw-worker.js`
 
